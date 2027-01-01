@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sikandar Technologies &amp; Apps | Hafiz Raja Sikandar Ali</title>
+<meta name="description" content="Sikandar Technologies & Apps: Flutter app development by Hafiz Raja Sikandar Ali.">
+<style>
+  :root { color-scheme: light; --paper:#fdf8ff; --ink:#17261f; --brand:#14523f; --card:#fff; --line:#cfddd5; --accent:#e9b44c; --link:#5a189a; }
+  @media (prefers-color-scheme: dark) {
+    :root { color-scheme: dark; --paper:#140f24; --ink:#e4eee8; --brand:#175a45; --card:#16241e; --line:#33284f; --accent:#e9b44c; --link:#d8b4fe; }
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; scroll-padding-top:110px; }
+  body { background:var(--paper); color:var(--ink); font:17px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
+  nav { position:sticky; top:0; background:var(--brand); color:#fff; padding:12px 0; border-bottom:3px solid var(--accent); }
+  nav .wrap { display:flex; flex-wrap:wrap; gap:8px 24px; justify-content:space-between; }
+  nav a { color:#fff; text-decoration:none; }
+  .links { display:flex; flex-wrap:wrap; gap:18px; }
+  .hero { background:var(--brand); color:#fff; padding:72px 0; }
+  h1 { font:700 clamp(2rem,6vw,3.4rem)/1.15 Georgia,serif; max-width:16em; }
+  .hero p { margin:16px 0 28px; max-width:34em; }
+  .btn { display:inline-block; background:var(--accent); color:#17261f; padding:12px 22px; border-radius:6px; text-decoration:none; font-weight:600; }
+  section { padding:52px 0; border-bottom:1px solid var(--line); }
+  h2 { font:700 1.8rem/1.3 Georgia,serif; margin-bottom:16px; }
+  h3 { font-size:1.1rem; margin-bottom:6px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:20px; }
+  a { color:var(--link); overflow-wrap:anywhere; }
+  footer { text-align:center; padding:28px 20px; font-size:.9rem; }
+
+  /* colorful theme */
+  nav { background:#2b1a6b; border-bottom:0; box-shadow:0 4px 0 #ffb703; }
+  .hero { background:linear-gradient(125deg,#5a189a,#b5175e 55%,#c2410c); padding:96px 0; }
+  .btn { background:#ffd60a; color:#1d1145; border-radius:30px; }
+  h2 { color:var(--link); }
+  .item { border:0; color:#fff; }
+  .item:nth-child(1) { background:#5b3fd6; }
+  .item:nth-child(2) { background:#c2185b; }
+  .item:nth-child(3) { background:#00756a; }
+  .item:nth-child(4) { background:#b45309; }
+  #apps .item { background:linear-gradient(120deg,#1d4ed8,#6d28d9); }
+  #contact { border:0; }
+  footer { background:#2b1a6b; color:#fff; }
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a href="#home"><strong>Sikandar Technologies &amp; Apps</strong></a>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#apps">Apps</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="wrap">
+    <h1>Simple, useful mobile apps built with Flutter</h1>
+    <p>Sikandar Technologies &amp; Apps is led by Hafiz Raja Sikandar Ali, a Flutter app developer.</p>
+    <a class="btn" href="#contact">Contact us</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="about">
+    <h2>About</h2>
+    <p>I am Hafiz Raja Sikandar Ali, a Flutter app developer. Through Sikandar Technologies &amp; Apps, I aim to build clear and easy-to-use apps that help people with everyday tasks.</p>
+  </section>
+
+  <section id="services">
+    <h2>Services</h2>
+    <div class="grid">
+      <div class="item"><h3>Flutter app development</h3><p>Mobile apps for your idea or business.</p></div>
+      <div class="item"><h3>App interface design</h3><p>Clean screens that are easy to use.</p></div>
+      <div class="item"><h3>Play Store publishing</h3><p>Help with preparing and releasing your app on Google Play.</p></div>
+      <div class="item"><h3>Updates and bug fixing</h3><p>Improvements and fixes for existing Flutter apps.</p></div>
+    </div>
+  </section>
+
+  <section id="apps">
+    <h2>Our apps</h2>
+    <div class="item">
+      <h3>Khata</h3>
+      <p>A monthly expense app that helps you record your spending and see your monthly total.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>For projects, questions or app feedback, email us at<br>
+      <a href="mailto:hafizrajasikandarali.ali@gmail.com">hafizrajasikandarali.ali@gmail.com</a></p>
+  </section>
+</main>
+
+<footer>© 2027 Sikandar Technologies &amp; Apps</footer>
+</body>
+</html>
